@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "neon-garden",
+    "name": "Neon Garden",
+    "nameZh": "霓虹花园",
+    "preview": "https://example.invalid/neon-garden.webp",
+    "tags": ["neon", "garden"],
+    "addedAt": "2026-07-17",
+    "files": ["skin.json", "background.webp", "preview.webp", "palette.json"]
+  },
+  {
+    "slug": "paper-sun",
+    "name": "Paper Sun",
+    "nameZh": "纸上暖阳",
+    "preview": "https://example.invalid/paper-sun.webp",
+    "tags": ["minimal", "light"],
+    "addedAt": "2026-07-17",
+    "files": ["skin.json", "background.webp", "preview.webp"]
+  },
+  {
+    "slug": "evil-script",
+    "name": "Evil Script",
+    "files": ["skin.json", "background.webp", "preview.webp", "evil.js"]
+  },
+  {
+    "slug": "external-link",
+    "name": "External Link",
+    "files": ["skin.json", "background.webp", "preview.webp"]
+  }
+]

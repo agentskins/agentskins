@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "agentskins/v0",
+  "slug": "neon-garden",
+  "name": "Neon Garden",
+  "nameZh": "霓虹花园",
+  "creator": "agentskins",
+  "description": "Electric flowers in a quiet night garden.",
+  "rights": {
+    "source": "original",
+    "method": "ai-generated (image-2, 2026-07)",
+    "commercial": true
+  },
+  "provider": "codex-dream-skin",
+  "hosts": ["chatgpt-desktop"]
+}

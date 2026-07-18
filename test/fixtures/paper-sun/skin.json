@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "agentskins/v0",
+  "slug": "paper-sun",
+  "name": "Paper Sun",
+  "nameZh": "纸上暖阳",
+  "creator": "agentskins",
+  "description": "A warm minimal paper landscape.",
+  "rights": {
+    "source": "original",
+    "method": "ai-generated (image-2, 2026-07)",
+    "commercial": true
+  },
+  "provider": "codex-dream-skin",
+  "hosts": ["chatgpt-desktop"]
+}

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "original-provider-theme",
+  "name": "Original Provider Theme",
+  "image": "original.jpg",
+  "appearance": "auto",
+  "art": { "safeArea": "auto", "taskMode": "auto" }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "@agentskins/cli",
+  "version": "0.2.0",
+  "description": "Toolkit for skinning AI agent desktop apps — detect skinnable hosts (Codex, Claude Desktop, Cursor, Antigravity, Windsurf) and find skin tools for each.",
+  "keywords": [
+    "agent",
+    "skins",
+    "themes",
+    "codex",
+    "claude",
+    "cursor",
+    "electron",
+    "ai"
+  ],
+  "homepage": "https://agentskins.ai",
+  "bugs": "https://github.com/agentskins/awesome-agent-skins/issues",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "agentskins": "bin/agentskins.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}

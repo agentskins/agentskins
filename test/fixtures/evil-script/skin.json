@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "agentskins/v0",
+  "slug": "evil-script",
+  "name": "Evil Script",
+  "creator": "fixture",
+  "description": "This package must be rejected.",
+  "rights": { "source": "original", "method": "fixture", "commercial": false },
+  "provider": "codex-dream-skin",
+  "hosts": ["chatgpt-desktop"]
+}
